@@ -1,0 +1,6 @@
+{
+  // Avoid false-positive "Unknown at rule @tailwind" warnings from the CSS language server
+  "css.lint.unknownAtRules": "ignore"
+}
+
+
